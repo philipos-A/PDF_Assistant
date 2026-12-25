@@ -125,6 +125,7 @@ Open <http://localhost:5173>. The backend runs on <http://localhost:8000>
 ```bash
 make test                 # backend pytest suite (Anthropic client is mocked; no API calls)
 make build                # frontend type-check + production build
+(cd frontend && npm test)  # frontend unit tests for the page-ref and speech helpers (Node built-in runner, Node 22.18+)
 ```
 
 ## Configuration (`backend/.env`)
